@@ -1,16 +1,18 @@
-## Hi there 👋
+# Francesco. 👋
+I design and develop web and mobile applications. From analyzing network logic and access security to the final user interface. Tailor-made. Fully optimized.
+*Selected projects only. Maximum focus on logic and structure.*
+---
+### 🛠️ The Stack
+- **Web & Mobile Development:** Angular, Flutter, Dart, JavaScript, HTML/CSS
+- **Backend & Data Logic:** Java, Python, SQL, Firebase
+- **Security & Architecture:** Keycloak (IAM), Network Architecture Logic (ISO/OSI Model)
 
-<!--
-**barzagit/barzagit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### ⏳ Current Status & Availability
+- 🟢 **Available for new projects:** Open to new challenges and commissions for official projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📩 Connect
+If you have a project that requires solid logic and clean execution, let's talk.
