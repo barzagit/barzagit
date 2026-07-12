@@ -1,4 +1,4 @@
-# Francesco. 👋
+# Barza. 👋
 I design and develop web and mobile applications. From analyzing network logic and access security to the final user interface. Tailor-made. Fully optimized.
 *Selected projects only. Maximum focus on logic and structure.*
 ---
